@@ -27,7 +27,7 @@
 }
 
 .navbar-left ul li {
-    cursor: pointer;
+    cursor: not-allowed;
 }
 
 .navbar-right {
@@ -38,7 +38,7 @@
 
 .navbar .icons {
     width: 20px;
-    cursor: pointer;
+    cursor: not-allowed;
 }
 
 .navbar-right .profile {
@@ -81,6 +81,17 @@
 }
 
 /* Mobile Responsiveness */
+
+@media (max-width: 1052px) {
+    .navbar {
+        font-size: 12px;
+    }
+
+    .icons,
+    .navbar p {
+        display: none;
+    }
+}
 
 @media (max-width: 800px) {
     .navbar {

@@ -32,7 +32,7 @@ const Login = () => {
       <img src={logo} className='login-logo' alt="" />
       <div className="login-form">
         <h1>{signState}</h1>
-        <form >
+        <form id="form-login">
           {signState === "Sign Up"?
           <input value={name} onChange={(event)=>{setName(event.target.value)}} type="text" placeholder='Your Name'/>:<></> }
           <input value={email} onChange={(event)=>{setEmail(event.target.value)}} type="email" placeholder='Email'/>

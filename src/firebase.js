@@ -1,4 +1,3 @@
-// Import the functions you need from the SDKs you need
 import { initializeApp } from "firebase/app";
 import {
   createUserWithEmailAndPassword,
@@ -12,10 +11,7 @@ import { addDoc,
      } from "firebase/firestore";
 import { toast } from "react-toastify";
 
-// TODO: Add SDKs for Firebase products that you want to use
-// https://firebase.google.com/docs/web/setup#available-libraries
 
-// Your web app's Firebase configuration
 const firebaseConfig = {
   apiKey: "AIzaSyBvpZoPfk8s3XRv1iZCRVd1XJQY8wAKu1s",
   authDomain: "netflix-clone-232c2.firebaseapp.com",
@@ -25,7 +21,6 @@ const firebaseConfig = {
   appId: "1:694417720103:web:0b6def943e43381dca9f02"
 };
 
-// Initialize Firebase
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app)
 const db = getFirestore(app)

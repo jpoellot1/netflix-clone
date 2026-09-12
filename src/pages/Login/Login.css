@@ -62,6 +62,7 @@
     justify-content: space-between;
     color: #b3b3b3;
     font-size: 12px;
+    cursor: not-allowed;
 }
 
 .remember {
